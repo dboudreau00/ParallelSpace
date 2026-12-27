@@ -4,8 +4,8 @@
 
 # Parallel Space
 
-**Run isolated, parallel copies of any Windows app — so you can be signed into
-several accounts at once.**
+**A multi-account launcher for Windows: run separate copies of the same app, each
+with its own profile, and stay signed into several accounts at once.**
 
 Two Chrome profiles. Three Telegram accounts. A work Slack and a client Slack.
 Each copy gets its own profile, so each one is a separate login.
@@ -39,6 +39,9 @@ Parallel Space keeps a **catalog** of these recipes, detects which of them you h
 installed, and adds them as one-click "spaces". Anything not in the catalog you can
 add yourself and pick the technique.
 
+> **This is profile separation, not a security sandbox.** Copies run as the same
+> Windows user and can reach the same files.
+>
 > **The honest caveat.** The isolated-profile fallback cannot separate accounts for
 > apps that resolve their data folder through the Windows known-folder API rather
 > than the environment — Discord is the notable one, which is exactly why it uses
